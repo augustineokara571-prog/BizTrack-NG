@@ -1,5 +1,5 @@
 
-const API_URL = 'http://localhost/biztrack-api';
+const API_URL = 'https://biztrackng.infinityfreeapp.com/biztrack-api';
 
 async function request(endpoint, options = {}) {
   const response = await fetch(`${API_URL}${endpoint}`, {
