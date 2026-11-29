@@ -1,0 +1,15 @@
+
+RewriteEngine On
+
+RewriteBase /biztrack-api/
+
+<IfModule mod_headers.c>
+    Header always set Access-Control-Allow-Origin "https://biztrack-ng-phi.vercel.app"
+    Header always set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Content-Type, Authorization"
+</IfModule>
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^ index.php [QSA,L]
